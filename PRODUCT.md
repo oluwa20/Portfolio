@@ -20,7 +20,7 @@ Personal portfolio of Faisal Ali-Adebambo, a full-stack software engineer (.NET 
 
 ## Positioning
 
-Almost all of his work lives in private company repositories, so his public GitHub shows little. The portfolio points at the shipped products themselves (live apps and product sites at Teknikforce) rather than at code.
+Almost all of his work lives in private company repositories, so the portfolio points at the shipped products themselves (live apps and product sites at Teknikforce). HookLedger and IFS Doctor are the public code: they show Azure, CI/CD and testing.
 
 ## Operating Context
 
@@ -28,8 +28,10 @@ Read on desktop between other candidates, often opened from a phone via LinkedIn
 
 ## Capabilities and Constraints
 
-- Content must match the approved CV (`../Faisal_AliAdebambo_CV.pdf`): Teknikforce Feb 2025 – Aug 2026, Codeweb Solutions Jul 2022 – Jan 2025, NOUN B.Sc. (in progress), ALX certificate.
-- Current work: Boridesk (multi-client helpdesk for outsourced support agencies, founder) and NavAssist (freelance). Do not mention Brain Tech.
+- Content must match the approved CV (`../Faisal_AliAdebambo_CV.pdf`): Teknikforce Feb 2025 – Dec 2026, Codeweb Solutions Jul 2022 – Jan 2025, NOUN B.Sc. (in progress), ALX certificate.
+- Personal projects: HookLedger (payment-webhook ledger on Azure, live demo), IFS Doctor (QNX hackathon, .NET command-line tool), Boridesk (own product, 2026) and NavAssist (freelance). Do not mention Brain Tech.
+- Link only github.com/oluwa20.
+- Teknikforce payments were JVZoo and PayKickStart. Lemon Squeezy belongs to Boridesk and HookLedger.
 - Do not show commit counts or product-count claims (66+, 22, 40). Do not use skill-percentage bars.
 - Built the shared .NET 10 mobile backend solo.
 
@@ -41,6 +43,7 @@ Name: Faisal Ali-Adebambo. Voice: professional, plain and direct, never hype or 
 
 - Product screenshots in `img/`: gymertia, eatona, udharu, kundli, allcalcs, wemia, cloudfunnels, shopfunnels, webira.
 - Live links: teknikforceapps.in/{gymertia,eatona,udharu,kundli,allcalcs,wemia}, yournextfunnel.in, getshopfunnels.in/sales, getwebira.in.
+- HookLedger demo and source; IFS Doctor source; boridesk.com.
 - No screenshots for Explaineroo, Callsi, Voisi or NavAssist; describe them in text, don't fabricate imagery.
 - No testimonials, no client logos; do not invent any.
 

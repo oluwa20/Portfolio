@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Faisal Ali-Adebambo | Full-Stack Software Engineer (.NET &amp; Mobile)</title>
-    <meta name="description" content="Faisal Ali-Adebambo, full-stack software engineer working in C#, ASP.NET Core, Flutter and .NET MAUI. Mobile apps, APIs and AI-powered products.">
+    <meta name="description" content="Faisal Ali-Adebambo, full-stack software engineer working in C#, ASP.NET Core, Flutter, .NET MAUI and Azure. Mobile apps, APIs, AI-powered products and cloud deployments.">
     <meta name="theme-color" content="#F2F3EF">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +25,7 @@
         <a class="brand" href="#top">Faisal Ali-Adebambo</a>
         <nav class="nav" aria-label="Sections">
             <a href="#apps">Apps</a>
+            <a href="#code">Code</a>
             <a href="#ai">AI products</a>
             <a href="#sites">Product sites</a>
             <a href="#experience">Experience</a>
@@ -41,20 +42,20 @@
     <section class="hero" id="top">
         <div class="wrap">
             <div class="hero-text">
-                <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to full-time roles, remote or relocation</p>
+                <p class="status"><span class="status-dot" aria-hidden="true"></span>Available now for full-time roles, remote or relocation</p>
                 <h1>I build mobile apps, the APIs behind them and <span>AI&#8209;powered products.</span></h1>
-                <p class="lead">Full-stack software engineer working in C#, ASP.NET Core, Flutter and .NET MAUI, with over four years of shipping production software. Most of my work lives in private company repositories, so this page shows the shipped products themselves.</p>
+                <p class="lead">Full-stack software engineer working in C#, ASP.NET Core, Flutter and .NET MAUI, with over four years of shipping production software. Most of that work lives in private company repositories, so this page shows the shipped products, plus two recent projects whose code you can read.</p>
                 <div class="actions">
                     <a class="btn btn--primary" href="mailto:oluwabori2004@gmail.com">Email me <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
                     <a class="btn btn--outline" href="#apps">See my work</a>
-                    <a class="btn btn--outline" href="#experience">Now: Boridesk</a>
+                    <a class="btn btn--outline" href="#code">Read my code</a>
                 </div>
             </div>
             <figure class="portrait">
                 <img src="img/faisal.jpg" width="460" height="460" alt="Portrait of Faisal Ali-Adebambo">
                 <figcaption>
                     <strong>Lagos, Nigeria (WAT, UTC+1)</strong>
-                    <span>Currently founding Boridesk</span>
+                    <span>Open to any time zone, or to relocating</span>
                 </figcaption>
             </figure>
         </div>
@@ -71,7 +72,7 @@
                     <img src="img/gymertia.jpg" width="740" height="600" loading="lazy" alt="Gymertia product page">
                     <div class="app-body">
                         <h3>Gymertia</h3>
-                        <p>AI gym trainer. Workout plans that adapt every session, real-time coaching and equipment recognition from the camera.</p>
+                        <p>AI gym trainer. Workout plans that adapt every session, real-time coaching and equipment recognition from the camera. 10,000+ downloads.</p>
                         <p class="stack">Flutter · ASP.NET Core · MySQL · OpenAI</p>
                         <a class="live" href="https://teknikforceapps.in/gymertia" target="_blank" rel="noopener">View live <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
                     </div>
@@ -98,7 +99,7 @@
                     <img src="img/kundli.jpg" width="740" height="600" loading="lazy" alt="Kundli SuperApp product page">
                     <div class="app-body">
                         <h3>Kundli SuperApp</h3>
-                        <p>Vedic astrology app: birth charts, daily Panchang, Kundali matching, Jyotish reports, subscriptions and an AI astrology chat.</p>
+                        <p>Vedic astrology app: birth charts, daily Panchang, Kundali matching, Jyotish reports, subscriptions and an AI astrology chat. 500,000+ downloads.</p>
                         <p class="stack">.NET MAUI Blazor Hybrid · C#</p>
                         <a class="live" href="https://teknikforceapps.in/kundli" target="_blank" rel="noopener">View live <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
                     </div>
@@ -125,6 +126,54 @@
         </div>
     </section>
 
+    <section class="section section--alt" id="code">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Code you can read and run</h2>
+                <p>Two personal projects from December 2026, with the full source on GitHub.</p>
+            </div>
+            <div class="projects">
+                <article class="project">
+                    <div class="project-text">
+                        <h3>HookLedger</h3>
+                        <p>A ledger for Stripe and Lemon Squeezy payment webhooks. It checks every signature, drops duplicates and handles events that arrive in the wrong order, so a payment ends up right however its messages come in.</p>
+                        <p>It runs on Azure Container Apps. GitHub Actions tests and deploys each change with Bicep, signs in to Azure without a stored password, and rolls back by itself if the check after a deploy fails.</p>
+                        <p class="meta">.NET 10 · EF Core · PostgreSQL · Azure Container Apps · Storage queues · Key Vault · Application Insights · Bicep · GitHub Actions · Docker</p>
+                        <div class="project-links">
+                            <a class="btn btn--primary btn--small" href="https://ca-hookledger-api-dev.mangowave-fd6407b7.germanywestcentral.azurecontainerapps.io/" target="_blank" rel="noopener">Try the live demo <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
+                            <a class="live" href="https://github.com/oluwa20/hookledger" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
+                        </div>
+                    </div>
+                    <figure class="project-figure">
+                        <a href="https://ca-hookledger-api-dev.mangowave-fd6407b7.germanywestcentral.azurecontainerapps.io/" target="_blank" rel="noopener"><img src="img/hookledger.jpg" width="1280" height="692" loading="lazy" alt="HookLedger live demo. A $42 refund hangs on a hook, set aside, while its charge goes through the signature check and the ledger beside it records each step."></a>
+                        <figcaption>The live demo, holding a refund until its charge turns up. After a quiet spell it can take a minute to open.</figcaption>
+                    </figure>
+                </article>
+                <article class="project">
+                    <div class="project-text">
+                        <h3>IFS Doctor</h3>
+                        <p>A command-line tool for engineers who build boot images for QNX, an operating system used in cars and medical devices. It reads the build file and every program in it, then reports what would stop the image from booting, with the line number and the fix.</p>
+                        <p>Built for a QNX hackathon. It runs on Windows, Linux and macOS, and can report problems straight onto a GitHub pull request.</p>
+                        <p class="meta">.NET 10 · C# · ELF binary parsing · SARIF · xUnit · GitHub Actions</p>
+                        <div class="project-links">
+                            <a class="live" href="https://github.com/oluwa20/qnx-ifs-doctor" target="_blank" rel="noopener">Source on GitHub <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
+                        </div>
+                    </div>
+                    <figure class="project-figure">
+                        <pre class="terminal" tabindex="0" aria-label="Example IFS Doctor output"><code><span class="t-cmd">$ qnx-ifs-doctor check broken.build</span>
+
+<b>error IFS003</b>  broken.build:22
+hello-sensor needs libm.so.3, which isn&rsquo;t in the image or on a library path.
+
+<b>fix</b>  Add this line to the file list:
+libm.so.3</code></pre>
+                        <figcaption>An example finding. It has ten checks like this one.</figcaption>
+                    </figure>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <section class="section" id="ai">
         <div class="wrap">
             <div class="section-head">
@@ -135,7 +184,7 @@
                 <div class="row">
                     <div class="row-title"><h3>Explaineroo</h3><span class="meta">2026 · Sole developer</span></div>
                     <div class="row-body"><p>AI explainer-video generator that turns a script into a finished animated video: shot plan, visuals, music, scene animation and character generation.</p><p class="meta">.NET MAUI Blazor · ASP.NET Core · OpenAI · Gemini · ElevenLabs · Replicate · FFmpeg</p></div>
-                    <span class="note">Private, in development</span>
+                    <span class="note">Private company project</span>
                 </div>
                 <div class="row">
                     <div class="row-title"><h3>Callsi</h3><span class="meta">2025 · Features and sales site</span></div>
@@ -227,12 +276,13 @@
         <div class="wrap">
             <div class="two">
                 <div class="col">
-                    <h2 class="h2">Now</h2>
+                    <h2 class="h2">Other projects</h2>
                     <div class="cards">
-                        <div class="card card--featured">
+                        <div class="card">
                             <h3>Boridesk</h3>
-                            <span class="tag">Currently building · Founder and developer · 2026 to present</span>
-                            <p>A multi-client helpdesk for outsourced support agencies: one workspace per client brand, with flat-rate pricing instead of per-agent. ASP.NET Core, PostgreSQL, React + TypeScript, multi-tenant.</p>
+                            <span class="tag">My own product · 2026</span>
+                            <p>A multi-client helpdesk for outsourced support agencies: one workspace per client brand, with subscription billing through Lemon Squeezy. ASP.NET Core, PostgreSQL, React + TypeScript, multi-tenant.</p>
+                            <a class="live" href="https://boridesk.com/" target="_blank" rel="noopener">boridesk.com <svg class="icon icon--sm" aria-hidden="true"><use href="#i-out"/></svg></a>
                         </div>
                         <div class="card">
                             <h3>NavAssist</h3>
@@ -245,7 +295,7 @@
                     <h2 class="h2">Experience</h2>
                     <ol class="timeline">
                         <li>
-                            <span class="meta">Feb 2025 – Aug 2026</span>
+                            <span class="meta">Feb 2025 – Dec 2026</span>
                             <h3>Software Developer, Teknikforce</h3>
                             <p>Mobile apps and their shared .NET 10 backend, AI SaaS features, product sites, payments and memberships.</p>
                         </li>
@@ -267,11 +317,14 @@
                 <h2 class="h2">Skills</h2>
                 <dl class="skills">
                     <div><dt>Languages</dt><dd>C#, Dart, SQL, JavaScript, HTML, CSS</dd></div>
-                    <div><dt>Backend</dt><dd>ASP.NET Core, ASP.NET MVC, Web API, REST, Clean Architecture, payment webhooks</dd></div>
-                    <div><dt>Mobile and frontend</dt><dd>Flutter, .NET MAUI, Blazor, Razor, Bootstrap, Tailwind CSS</dd></div>
+                    <div><dt>Backend</dt><dd>ASP.NET Core, ASP.NET MVC, Web API, REST, SignalR, Clean Architecture, payment webhooks</dd></div>
+                    <div><dt>Mobile and frontend</dt><dd>Flutter, .NET MAUI, Blazor, React, Razor, Bootstrap, Tailwind CSS</dd></div>
                     <div><dt>Data</dt><dd>MySQL, SQL Server, PostgreSQL, SQLite, Dapper, Entity Framework Core</dd></div>
                     <div><dt>AI</dt><dd>OpenAI, Google Gemini, ElevenLabs, Replicate, Twilio, TensorFlow Lite</dd></div>
-                    <div><dt>Cloud and tools</dt><dd>AWS S3 and IAM, Firebase, AdMob, Git, GitHub, Google Play and App Store</dd></div>
+                    <div><dt>Azure</dt><dd>Container Apps, Azure Database for PostgreSQL, Storage queues, Key Vault, managed identity, Application Insights</dd></div>
+                    <div><dt>DevOps</dt><dd>GitHub Actions CI/CD, Bicep, Docker, OIDC sign-in, OpenTelemetry</dd></div>
+                    <div><dt>Testing</dt><dd>xUnit, NUnit, Testcontainers, integration tests</dd></div>
+                    <div><dt>Other services</dt><dd>AWS S3 and IAM, Firebase, AdMob, Git, GitHub, Google Play and App Store</dd></div>
                 </dl>
             </div>
         </div>
@@ -281,7 +334,7 @@
         <div class="wrap contact">
             <div class="contact-text">
                 <h2>Let&rsquo;s work together.</h2>
-                <p>Open to full-time roles, remote in any timezone or on relocation. Email is the quickest way to reach me.</p>
+                <p>Available now for full-time roles, remote in any timezone or on relocation. Email is the quickest way to reach me.</p>
                 <div class="actions">
                     <a class="btn btn--white" href="mailto:oluwabori2004@gmail.com">oluwabori2004@gmail.com</a>
                     <a class="btn btn--white-outline" href="cv/Faisal_AliAdebambo_CV.pdf" download>Download CV</a>
@@ -290,7 +343,7 @@
             <dl class="contact-list">
                 <div><dt>Phone</dt><dd><a href="tel:+2349015568686">+234 901 556 8686</a></dd></div>
                 <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/faisal-ali-adebambo-2a0263272/" target="_blank" rel="noopener">faisal-ali-adebambo</a></dd></div>
-                <div><dt>GitHub</dt><dd><a href="https://github.com/Faisal123net" target="_blank" rel="noopener">Faisal123net</a> (work)<br><a href="https://github.com/oluwa20" target="_blank" rel="noopener">oluwa20</a> (personal)</dd></div>
+                <div><dt>GitHub</dt><dd><a href="https://github.com/oluwa20" target="_blank" rel="noopener">oluwa20</a></dd></div>
                 <div><dt>Location</dt><dd>Lagos, Nigeria</dd></div>
             </dl>
         </div>
